@@ -1,6 +1,6 @@
-
-
 # 28th February 2018
+
+![SIOC 1.36 Changes](https://github.com/rdfs-org/rdfs.org/blob/master/sioc/spec/img/sioc136changes.png)
 
 ## Adding new properties
 
