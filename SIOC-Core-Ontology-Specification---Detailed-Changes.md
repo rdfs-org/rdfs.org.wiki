@@ -9,11 +9,11 @@ The following properties have been added:
 * **sioc:delivered_at**: When this [Item] was delivered, in ISO 8601 format.
 * **sioc:discussion_of**: The Item that this discussion (sioc:Forum, sioc:Thread, sioct:WikiArticle, foaf:Document, etc.) is about. Inverse of has_discussion.
 * **sioc:generator**: A URI for the application used to generate this Item (e.g. the URI of a mobile or desktop app such as Tweetdeck).
-* **sioc:likes**: Used to indicate some form of endorsement by a UserAccount or Agent of an Item, Container, Space, UserAccount, etc. This provides a lightweight option to denote who liked what. For a fuller description of the like action/activity with associated dates and more, use the Like Activity Type in ActivityStreams or the LikeAction in schema.org.
+* **sioc:likes**: Used to indicate some form of endorsement by a UserAccount or Agent of an Item, Container, Space, UserAccount, etc. This provides a lightweight option to denote who liked what. For a fuller description of the like action/activity with associated dates and more, use the [Like](https://www.w3.org/TR/activitystreams-vocabulary/#dfn-like) Activity Type in ActivityStreams or the [LikeAction](http://schema.org/LikeAction) in schema.org.
 * **sioc:mentions**: Refers to a UserAccount that a particular Item mentions.
 * **sioc:read_at**: When this [Item] was read, in ISO 8601 format.
 * **sioc:respond_to**: For the reply-to address set in email messages, IMs, etc. The property name was chosen to avoid confusion with has_reply/reply_of (the reply graph).
-* **sioc:shared_by**: For shared Items where there is a certain creator_of and an intermediary who shares or forwards it (e.g. as a sibling Item with a modified date). For a fuller description of the share activity/action, use the Announce Activity Type in ActivityStreams or the ShareAction in schema.org.
+* **sioc:shared_by**: For shared Items where there is a certain creator_of and an intermediary who shares or forwards it (e.g. as a sibling Item with a modified date). For a fuller description of the share activity/action, use the [Announce](https://www.w3.org/TR/activitystreams-vocabulary/#dfn-announce) Activity Type in ActivityStreams or the [ShareAction](http://schema.org/ShareAction) in schema.org.
 
 ## Changing the domain (rdfs:domain) and range (rdfs:range) of existing properties
 
