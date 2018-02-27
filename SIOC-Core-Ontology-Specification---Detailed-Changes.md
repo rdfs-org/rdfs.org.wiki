@@ -8,7 +8,7 @@ The following properties have been added:
 
 * **sioc:delivered_at**: When this [Item] was delivered, in ISO 8601 format.
 * **sioc:discussion_of**: The Item that this discussion (sioc:Forum, sioc:Thread, sioct:WikiArticle, foaf:Document, etc.) is about. Inverse of has_discussion.
-* **sioc:generator**: A URI for the application used to generate this Item (e.g. the URI of a mobile or desktop app such as Tweetdeck).
+* **sioc:generator**: A URI for the application used to generate this Item (e.g. the URI of a mobile or desktop app such as TweetDeck).
 * **sioc:likes**: Used to indicate some form of endorsement by a UserAccount or Agent of an Item, Container, Space, UserAccount, etc. This provides a lightweight option to denote who liked what. For a fuller description of the like action/activity with associated dates and more, use the [Like](https://www.w3.org/TR/activitystreams-vocabulary/#dfn-like) Activity Type in ActivityStreams or the [LikeAction](http://schema.org/LikeAction) in schema.org.
 * **sioc:mentions**: Refers to a UserAccount that a particular Item mentions.
 * **sioc:read_at**: When this [Item] was read, in ISO 8601 format.
